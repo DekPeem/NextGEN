@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เข้าสู่ระบบ</title>
+  <link rel="stylesheet" href="Style2.css">
+</head>
+<body>
+  <div class="container"> 
+    <!-- ซ้าย: ภาพ + โลโก้ -->
+    <div class="left-panel">
+      <img src="" alt="INTERNTH Logo" class="logo">
+      <div class="image-overlay">
+        <img src="P.jpg" alt="Group of students" class="hero-image">
+      </div>
+    </div>
+
+    <!-- ขวา: ฟอร์มล็อกอิน -->
+    <div class="right-panel">
+      <a href="Nextgen.html" class="back-link">← กลับสู่หน้าหลัก</a>
+      <h2>เข้าสู่ระบบ</h2>
+      <p>สำหรับนักศึกษา พนักงาน และบริษัทประกาศงาน</p>
+
+      <form id="login-form">
+        <input type="email" placeholder="อีเมล" required>
+        <div class="password-field">
+          <input type="password" placeholder="รหัสผ่าน" id="password" required>
+          <span class="toggle-password"></span>
+        </div>
+        <a href="ลืมรหัสผ่าน.html" class="menu-item">ลืมรหัสผ่าน</a>
+        <button type="submit">เข้าสู่ระบบ</button>
+      </form>
+
+      <div class="or">หรือ</div>
+
+      <button class="social-login line">เข้าสู่ระบบด้วย LINE</button>
+      <button class="social-login google">เข้าสู่ระบบด้วย GOOGLE</button>
+
+      <p class="register-link">ยังไม่มีบัญชี? <a href="Register.html">ลงทะเบียนใหม่</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

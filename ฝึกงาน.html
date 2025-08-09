@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NextGen Job Search</title>
+<link rel="stylesheet" href="ฝึกงาน.css" />
+</head>
+<body>
+
+<header>
+  <a href="Nextgen.html" class="logo">🌐 Next<span style="color:#0078c8">GEN</span></a>
+  <nav>
+    <a href="#">ค้นหานักศึกษาฝึกงาน</a>
+    <a href="#">ค้นหาผู้หางาน</a>
+    <a href="#">อัตราค่าโฆษณา</a>
+    <a href="#">สำหรับบริษัท</a>
+    <a href="#">ติดต่อเรา</a>
+  </nav>
+  <div>
+    <a href="" class="btn btn-post">ลงประกาศงานฟรี</a>
+    <a href="Register.html" class="btn btn-register">ลงทะเบียน</a>
+  </div>
+</header>
+
+<main>
+  <aside class="sidebar">
+    <h3>ตัวกรองค้นหางาน</h3>
+    <label for="category">หมวดหมู่งาน</label>
+    <select id="category" name="category">
+      <option value="">เลือกหมวดหมู่งาน</option>
+      <option value="business">จัดซื้อ/ธุรการ/ประสานงาน</option>
+      <option value="production">การผลิต/ควบคุมคุณภาพ</option>
+      <option value="tech">ช่างเทคนิค</option>
+      <option value="finance">บัญชี/การเงิน</option>
+      <option value="engineering">วิศวกรรม</option>
+      <option value="sales">งานขาย</option>
+      <option value="hr">ทรัพยากรบุคคล/HR</option>
+      <option value="customer">บริการลูกค้า</option>
+      <option value="logistics">Logistic/คลังสินค้า</option>
+    </select>
+    
+    <label for="salary">เงินเดือน/เบี้ยเลี้ยง</label>
+    <select id="salary" name="salary">
+      <option value="">ทั้งหมด</option>
+      <option value="0-1000">0 - 1,000 บาท</option>
+      <option value="1000-5000">1,000 - 5,000 บาท</option>
+      <option value="5000-10000">5,000 - 10,000 บาท</option>
+      <option value="10000+">มากกว่า 10,000 บาท</option>
+    </select>
+    
+    <label class="checkbox-label">
+      <input type="checkbox" id="onlineInterview" />
+      <span>รองรับการสัมภาษณ์ออนไลน์</span>
+    </label>
+
+    <button class="btn-search" onclick="searchJobs()">ค้นหา</button>
+  </aside>
+
+  <section class="job-list">
+    <div class="job-list-header">
+      ฝึกงาน <span id="jobCount">0</span> ตำแหน่ง
+    </div>
+    <div class="tabs">
+      <button class="active" onclick="filterJobs('intern', event)">ฝึกงาน</button>
+      <button onclick="filterJobs('fulltime', event)">งานประจำ</button>
+      <button onclick="filterJobs('contract', event)">ระยะสัญญา</button>
+    </div>
+
+    <div id="jobsContainer">
+      <div class="job-card">
+        <div class="company-name">บริษัท พิชัยมงคล คอนสตรัคชั่น จำกัด</div>
+        <div class="job-title">ธุรการ</div>
+        <div>
+          <span class="job-type intern">ฝึกงาน</span>
+          <span class="job-type online">สัมภาษณ์ออนไลน์</span>
+        </div>
+        <div class="job-detail">
+          <span>หมวดหมู่ : บัญชี/การเงิน</span>
+          <span>จำนวนรับสมัคร : 1 อัตรา</span>
+          <span>เบี้ยเลี้ยง : ไม่กำหนด</span>
+        </div>
+        <div class="time-posted">1 ชั่วโมงที่ผ่านมา</div>
+      </div>
+      <div class="job-card">
+        <div class="company-name">บริษัท พิชัยมงคล คอนสตรัคชั่น จำกัด</div>
+        <div class="job-title">สถาปนิก</div>
+        <div>
+          <span class="job-type intern">ฝึกงาน</span>
+          <span class="job-type online">สัมภาษณ์ออนไลน์</span>
+        </div>
+        <div class="job-detail">
+          <span>หมวดหมู่ : ออกแบบ/กราฟิกดีไซน์</span>
+          <span>จำนวนรับสมัคร : 3 อัตรา</span>
+          <span>เบี้ยเลี้ยง : ไม่กำหนด</span>
+        </div>
+        <div class="time-posted">2 ชั่วโมงที่ผ่านมา</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  function searchJobs() {
+    alert('ฟังก์ชันค้นหายังไม่ถูกพัฒนา');
+  }
+
+  function filterJobs(type, event) {
+    const buttons = document.querySelectorAll('.tabs button');
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+    // ฟังก์ชันกรองงานเพิ่มเติมตาม type ใส่ตรงนี้
+  }
+</script>
+
+</body>
+</html>
